@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 50%;
+    height: 100%;
+    margin: auto;
+    display: block;
+    margin-top: 10%;
+    font-size: 100%;
+    text-align: center;
+    align-items: center;
+    font-family: open_sans;
+    justify-content: center;
+    border: 1px solid red;
+    text-transform: uppercase;
+}
+
+@font-face{
+    font-family: open_sans;
+/*  src: url(Fontes/Robots\ Revenge.woff);
+    src: url(Fontes/robots-revenge/BebasNeue-Regular.ttf);*/
+    src: url(Fontes/robots-revenge/Antipasto-Pro-Regular-trial.ttf)
+}
+
+#ListaNomes{
+    width: 75%;
+    height: 100%;
+    margin: auto;
+    display: block;
+    text-align:left;
+    font-size: 25px;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+}
+
+#ListaNomes li{
+    margin-top: 5px;
+}
+
+h2{
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+#LABEL{
+    font-size: 20px;
+}
+
+#NomesSorteio{
+    height: 25px;
+    font-size: 25px;
+    margin-bottom: 5%;
+    border-radius: 20px;
+    align-items: center;
+    border: 1px solid black;
+}
+
+button{
+    width: 20%;
+    height: 35px;
+    cursor: pointer;
+    font-weight: 550;
+    margin-top: 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+}

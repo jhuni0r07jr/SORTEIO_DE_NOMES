@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteio de Nomes</title>
+    <script src="./decicao.js" defer></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h2>SORTEIO DE NOMES</h2>
+
+    <label id="LABEL">Digite aqui os nomes do sorteio.</label><br>
+    <input type="text" id="NomesSorteio" onclick="Nomes">
+
+    <ul id="ListaNomes"></ul>
+    <div id="ResultadosSorteio"></div>
+
+    <button onclick="Enviar()">ENVIAR</button>
+    <button onclick="Sorteio()">SORTEAR</button>
+</body>
+</html>

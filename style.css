@@ -8,14 +8,18 @@ body{
     height: 100%;
     margin: auto;
     display: block;
-    margin-top: 10%;
+    color: white;
     font-size: 100%;
+    margin-top: 10%;
+    font-weight: 650;
     text-align: center;
     align-items: center;
     font-family: open_sans;
     justify-content: center;
-    border: 1px solid red;
     text-transform: uppercase;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./Background/background1.jpeg);
 }
 
 @font-face{
@@ -38,7 +42,7 @@ body{
 }
 
 #ListaNomes li{
-    margin-top: 5px;
+    margin-top: 16px;
 }
 
 h2{
@@ -54,17 +58,35 @@ h2{
     height: 25px;
     font-size: 25px;
     margin-bottom: 5%;
+    text-align: center;
     border-radius: 20px;
     align-items: center;
     border: 1px solid black;
 }
 
 button{
-    width: 20%;
-    height: 35px;
+    width: 30%;
+    height: 40px;
+    color: #EEE;
     cursor: pointer;
+    font-size: 105%;
     font-weight: 550;
     margin-top: 20px;
     border-radius: 20px;
-    border: 1px solid black;
+    background: #1E3A8A;
+    border: 1px solid #2E2E2E;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background: #3B82F6;
+}
+
+#ResultadosSorteio{
+    margin-top: 10%;
+    font-size: 25px;
+}
+
+#BotaoSorteio{
+    margin-left: 15px;
 }

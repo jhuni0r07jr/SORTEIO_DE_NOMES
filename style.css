@@ -45,9 +45,14 @@ body{
     margin-top: 16px;
 }
 
-h2{
+h1{
     margin-top: 5%;
     margin-bottom: 5%;
+}
+
+input{
+    width: 60%;
+    height: 100%;
 }
 
 #LABEL{
@@ -65,11 +70,11 @@ h2{
 }
 
 button{
-    width: 30%;
+    width: 90px;
     height: 40px;
     color: #EEE;
     cursor: pointer;
-    font-size: 105%;
+    font-size: 100%;
     font-weight: 550;
     margin-top: 20px;
     border-radius: 20px;
@@ -89,4 +94,10 @@ button:hover{
 
 #BotaoSorteio{
     margin-left: 15px;
+}
+
+.Lixeira {
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
 }
